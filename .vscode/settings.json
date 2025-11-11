@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "/home/snldhb/chapt4/chapt4_ws/src/demo_cpp_service",
+    "files.associations": {
+        "chap4_interfaces": "cpp",
+        "chrono": "cpp"
+    },
+    "cmake.ignoreCMakeListsMissing": true
+}
